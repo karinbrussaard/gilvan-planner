@@ -1,3 +1,4 @@
+
 name = "gilvan-planner"
 main = "src/worker.js"
 compatibility_date = "2026-11-27"
@@ -9,7 +10,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "gilvan-planner-db"
-database_id = "database_id = "b8db9f16-7aea-433a-a922-5bb8083abcab"
+database_id = "b8db9f16-7aea-433a-a922-5bb8083abcab"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
