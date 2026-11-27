@@ -26,7 +26,7 @@ async function getState(db){
 function validItems(items){return Array.isArray(items)&&items.length<=300&&items.every(x=>x&&typeof x.id==='string'&&x.id.length<90&&typeof x.name==='string'&&x.name.length>0&&x.name.length<=250&&['za','zo','wo'].includes(x.day)&&typeof x.done==='boolean'&&['time','place','contact','notes','photo'].every(k=>typeof(x[k]||'')==='string')&&String(x.photo||'').length<400&&(!x.photo||/^\/api\/photos\/[a-f0-9-]{36}$/.test(x.photo)))}
 export default {
  async fetch(request,env){
-  if(!authorized(request,env.PLANNER_PASSWORD))return unauthorized();
+  
   const url=new URL(request.url),path=url.pathname;
   try{
    if(path==='/api/items'){
